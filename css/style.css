@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    }
+    
+    
+    body {
+    line-height: 1.6;
+    }
+    
+    
+    nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background: #222;
+    color: white;
+    }
+    
+    
+    nav ul {
+    display: flex;
+    list-style: none;
+    }
+    
+    
+    nav ul li {
+    margin-left: 20px;
+    }
+    
+    
+    nav ul li a {
+    color: white;
+    text-decoration: none;
+    }
+    
+    
+    .hero {
+    padding: 60px;
+    background: #f4f4f4;
+    text-align: center;
+    }
+    
+    
+    section {
+    padding: 40px;
+    }
+
+    .profile-box {
+        display: flex;
+        gap: 20px;
+        }
+        
+        
+        .profile-box div {
+        flex: 1;
+        padding: 20px;
+        border: 1px solid #ddd;
+        }
+        
+        
+        form {
+        max-width: 400px;
+        }
+        
+        
+        form input, form textarea, form button {
+        width: 100%;
+        margin-bottom: 10px;
+        padding: 10px;
+        }
+        
+        
+        button {
+        background: #222;
+        color: white;
+        border: none;
+        }
+        
+        
+        #result {
+        margin-top: 20px;
+        padding: 15px;
+        background: #f4f4f4;
+        }
+        
+        
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+        .profile-box {
+        flex-direction: column;
+        }
+        }
